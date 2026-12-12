@@ -24,6 +24,30 @@
           "value": "若猜想成立，奇权限制的最小本征值就给出第一激发能级，全空间谱隙可由两个奇偶子空间的最低能量之差求得。"
         }
       },
+      "review": {
+        "boundary_cases": "The graph size includes two vertices and the parameter includes zero, with an open upper endpoint at one. Repeated eigenvalues occupy separate slots and ties at the first excited energy are allowed.",
+        "correspondence": {
+          "conclusion": "The second entry of the full nondecreasing eigenvalue list and the first entry of the odd-sector list are both present and equal. Both lists preserve multiplicities.",
+          "correspondence": "The two local amplitudes give four matrix entries on the zero-zero and one-one patterns. Agreement outside the endpoints implements the tensor identity. The odd-count subtype carries the matrix of the invariant restriction.",
+          "definitions": "Equations Sixty-Three and Sixty-Four define the negative edge sum and its unnormalized local outer product. The text preceding Equation Seventy-One defines the parity sectors and their spectra.",
+          "hypotheses": "The graph is finite, simple, undirected and connected with at least two vertices. Each edge is counted once and has phase zero. The real parameter is at least zero and strictly less than one.",
+          "reviewer": "site-review-zeyilr6o4ETNIs78ahZHVWdKkaq--vGSmR8teDQ10OY",
+          "scope": "The equality is quantified over all eligible zero-phase graphs and parameters. Lemma Thirteen covers stars with at least three vertices. The arbitrary-phase extension has a separate question on page twenty-six.",
+          "source_statement": "Conjecture Two on page twenty-four of the first preprint by Wong, Bravyi, Gosset and Liu asks for equality of the full second eigenvalue and the odd-weight minimum for every connected interaction graph of the stated size and every eligible real parameter."
+        },
+        "dependencies": "Mathlib supplies finite graphs, matrices, finite parity counts and Hermitian spectra. The local definitions express the source constructions directly.",
+        "domains": "Finite graph vertices have finite ordinal labels. Bit strings index the computational basis of a complex Hilbert space. The operators are complex Hermitian with real spectra and the shared parameter is real.",
+        "evidence": {
+          "audit_sha256": "b4c23e92a1db678694d4a4134cc89ce14071c0e1be95a066977a61e60088dce0",
+          "owner_pull_request": 1,
+          "proposal_sha256": "dd27e3b5d246edb153d5eab393d11e4d484f79a9d6650ad4dafab636dd23b113"
+        },
+        "nonvacuity": "A single edge with parameter zero gives admissible inputs. For every admissible graph the full space has at least four basis states and a string of weight one belongs to the odd sector. The two eigenvalue lookups must succeed.",
+        "preparer": "site-publication-7ca758e478d1e8e8a7e70fbc08426727c311ab3f",
+        "reviewer": "site-review-zeyilr6o4ETNIs78ahZHVWdKkaq--vGSmR8teDQ10OY",
+        "source_sha256": "8037529ae362329dccd58328ee92f0f05291d304f8e4c82762ce159f325f1306",
+        "target_digest": "6b4be202841d0c06fb65689966d60a4e3c4a199f1de878db5f52bd8e1596b2cc"
+      },
       "source": {
         "authors": [
           "Benjamin Wong",
@@ -37,7 +61,7 @@
         "revision": "7ca758e478d1e8e8a7e70fbc08426727c311ab3f",
         "sha256": "8037529ae362329dccd58328ee92f0f05291d304f8e4c82762ce159f325f1306"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "6b4be202841d0c06fb65689966d60a4e3c4a199f1de878db5f52bd8e1596b2cc"
     }
   }

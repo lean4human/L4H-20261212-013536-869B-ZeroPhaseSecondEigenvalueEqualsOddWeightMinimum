@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Graphs with exactly two vertices are included. The graph consisting of a single edge attains the size bound.",
+      "clause": "connected-graph",
+      "conclusion": "The graph is universally quantified, so the spectral assertion covers every eligible graph.",
+      "definitions": "The vertices have finite ordinal labels and the adjacency is symmetric and loopless. A basis bit string assigns a binary value to the qubit at each vertex.",
+      "dependencies": "The ordinal labels name the vertices. Relabeling permutes the computational basis and preserves both relevant spectra.",
+      "hypotheses": "Connectedness and the inclusive lower bound of two are hypotheses on each input graph.",
+      "nonvacuity": "The edge on two vertices gives an admissible connected graph, so the graph hypotheses have instances.",
+      "quantifiers": "The target quantifies over every natural vertex count of at least two and every connected simple graph on that count.",
+      "scope_and_credit": "The interaction graph appears on page sixteen and the four authors impose connectedness and the size bound in Conjecture Two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero the local off-diagonal terms vanish and the matrix formula still applies. The upper endpoint one is excluded.",
+      "clause": "parameter-range",
+      "conclusion": "The spectral equality is required for each parameter in the interval, including the zero-parameter Hamiltonian.",
+      "definitions": "The same real parameter feeds every edge term, with real coefficients embedded in the complex matrix.",
+      "dependencies": "Equations Sixty-Three and Sixty-Four define the operator. Conjecture Two supplies the precise parameter bounds for the equality.",
+      "hypotheses": "The lower endpoint is inclusive and the upper endpoint is strict, as in the original conjecture on page twenty-four.",
+      "nonvacuity": "Zero satisfies both inequalities for any allowed graph and gives an instance of the parameter hypotheses.",
+      "quantifiers": "A universally quantified real parameter is supplied for each eligible graph. Both real inequalities are premises.",
+      "scope_and_credit": "The four authors state the interval for the zero-phase conjecture in Section Five, Subsection Five.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At parameter zero only the local zero-zero diagonal survives. The same rule applies even when there are no other vertices.",
+      "clause": "local-edge-operator",
+      "conclusion": "The entry rule gives the unnormalized outer product on the endpoint qubits tensored with identity on the other qubits.",
+      "definitions": "The two real amplitudes give the four outer-product coefficients one, the parameter twice, and its square.",
+      "dependencies": "Real conjugate-symmetric entries make the local matrix Hermitian, as required by the spectral definition.",
+      "hypotheses": "The endpoints are distinct, and the matrix entry is zero whenever the row and column differ at some other vertex.",
+      "nonvacuity": "Equal row and column strings that are zero at every vertex give a matrix entry of one for each edge term.",
+      "quantifiers": "The local entry rule applies to every pair of row and column bit strings, for each edge and each allowed parameter.",
+      "scope_and_credit": "Equation Sixty-Four gives the state and the following sentence specifies the tensor identity on the other qubits.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At exactly two vertices the connected graph has one summand. At parameter zero the summands are diagonal.",
+      "clause": "zero-phase-edge-sum",
+      "conclusion": "The negative edge sum gives the operator whose spectral value is compared with that of its odd-weight restriction.",
+      "definitions": "The Hamiltonian is the negative sum of the local edge terms, which only take the common real parameter.",
+      "dependencies": "Equations Sixty-Three and Sixty-Four define the operator. The paragraph after Equation Seventy-Seven identifies it with zero edge phases.",
+      "hypotheses": "The simple adjacency and strict endpoint ordering select one copy of each edge. The local coefficients are those at zero phase.",
+      "nonvacuity": "An admissible connected graph of at least two vertices contains an edge, so its term appears in the finite sum.",
+      "quantifiers": "The sum ranges over the vertex pairs of each graph and includes one ordered representative of each unordered edge.",
+      "scope_and_credit": "Equation Sixty-Three defines the original Hamiltonian. The authors separately ask about arbitrary phases on page twenty-six.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The odd sector is present at two vertices. When the parameter is zero the full operator is diagonal and preserves it.",
+      "clause": "odd-weight-restriction",
+      "conclusion": "The odd-count submatrix represents the restriction of the Hamiltonian to the invariant odd-weight subspace.",
+      "definitions": "The odd-count subtype selects the basis. The submatrix uses its inclusion for both row and column indices.",
+      "dependencies": "The entry rule guarantees invariance under the Hamiltonian. The principal submatrix of the Hermitian matrix is Hermitian.",
+      "hypotheses": "A nonzero local off-diagonal entry exchanges zero-zero and one-one at the endpoints and preserves all other bits.",
+      "nonvacuity": "A string with a single one lies in the odd sector. Toggling the first coordinate pairs the two parity classes.",
+      "quantifiers": "For every allowed input the restriction takes all computational basis strings with an odd count of ones.",
+      "scope_and_credit": "The parity subspaces and their spectral roles are described on page twenty-three before Equation Seventy-One.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The ordering permits repeated eigenvalues of either matrix, including at an energy shared by the two parity sectors.",
+      "clause": "counted-spectrum",
+      "conclusion": "Each list orders its eigenvalues starting with its least value. Repeated eigenvalues have separate entries.",
+      "definitions": "The multiset maps every spectral index to its real eigenvalue and retains equal values before the nondecreasing sort.",
+      "dependencies": "The Hermitian branch applies to both matrices. The empty case cannot satisfy the required occupied list lookups.",
+      "hypotheses": "The local entries have Hermitian symmetry, which is preserved by the real negative sum and the principal submatrix.",
+      "nonvacuity": "The full matrix has at least four basis vectors, and a string of weight one gives an odd-sector basis vector.",
+      "quantifiers": "The sorted spectrum is computed for both Hermitian matrices for every admissible graph and real parameter.",
+      "scope_and_credit": "The authors order the full spectrum on page twenty-two and the two parity-sector spectra on page twenty-three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A tie between the least odd eigenvalue and the second even eigenvalue is allowed, including degeneracy at the first excited level.",
+      "clause": "spectral-equality",
+      "conclusion": "Both lookups must return the same real number. This is the equality asked in the source conjecture.",
+      "definitions": "Zero-based index one selects the full-space second eigenvalue and index zero selects the least odd-sector eigenvalue.",
+      "dependencies": "Lemma Twelve and Equation Seventy-One explain the spectral context. The Lean target states the equality directly.",
+      "hypotheses": "The matrices are finite Hermitian and their dimensions ensure the indicated spectral entries exist.",
+      "nonvacuity": "The two lookups must each produce an occupied option, so missing entries cannot witness the equality.",
+      "quantifiers": "Under the universal graph and parameter hypotheses the target requires a common real value for the indicated spectral entries.",
+      "scope_and_credit": "This compares the two energies named in Conjecture Two. Lemma Thirteen establishes the equality for stars with at least three vertices.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "dd27e3b5d246edb153d5eab393d11e4d484f79a9d6650ad4dafab636dd23b113",
+  "repository": "lean4human/L4H-20261212-013536-869B-ZeroPhaseSecondEigenvalueEqualsOddWeightMinimum",
+  "reviewer_operation": "site-review-zeyilr6o4ETNIs78ahZHVWdKkaq--vGSmR8teDQ10OY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The seven clauses cover the connected graph and size hypotheses, the real parameter interval, the unnormalized two-qubit outer product and the negative sum over zero-phase edges, the invariant odd-weight sector, the sorted spectra with multiplicity, and the universal equality of Conjecture Two. The first preprint gives the definitions on page twenty, the parity decomposition on pages twenty-two and twenty-three, and the conjecture on page twenty-four. The independent question on page twenty-six quantifies over arbitrary edge phases.",
+  "source_digest": "8037529ae362329dccd58328ee92f0f05291d304f8e4c82762ce159f325f1306",
+  "target_id": "proposition"
+}
