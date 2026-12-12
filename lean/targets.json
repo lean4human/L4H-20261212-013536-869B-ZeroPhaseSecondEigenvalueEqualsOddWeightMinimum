@@ -9,5 +9,36 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-013536-869B-ZeroPhaseSecondEigenvalueEqualsOddWeightMinimum",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Define the unnormalized two-qubit state $\\lvert\\phi_s\\rangle=\\lvert 00\\rangle+s\\lvert 11\\rangle$. The EPR-like Hamiltonian of the graph is\n\n$$H_s=-\\sum_{\\{i,j\\}\\in E}(\\lvert\\phi_s\\rangle\\langle\\phi_s\\rvert)_{i,j}.$$\n\nEach summand acts by the indicated two-qubit operator on vertices $i$ and $j$ and by the identity on every other vertex. Let $\\mathcal H_{\\mathrm{odd}}$ be the span of the computational basis vectors whose bit strings have an odd number of ones. The operator $H_s$ preserves this subspace because its off-diagonal entries change two bits. With the full-space eigenvalues ordered increasingly and counted with multiplicity, decide whether, for every graph and parameter in the stated range,\n\n$$\\lambda_2(H_s)=\\lambda_{\\min}\\!\\bigl(H_s\\vert_{\\mathcal H_{\\mathrm{odd}}}\\bigr).$$",
+          "title": "Wong–Bravyi–Gosset–Liu Conjecture 2 on the Odd-Weight Spectrum at Zero Phase",
+          "value": "A positive answer would identify the first excited energy level with the lowest odd-weight eigenvalue and reduce the spectral gap to the difference of the two parity-sector minima."
+        },
+        "zh": {
+          "statement": "取未归一化的双量子比特态 $\\lvert\\phi_s\\rangle=\\lvert 00\\rangle+s\\lvert 11\\rangle$。图上的 EPR 类哈密顿量为\n\n$$H_s=-\\sum_{\\{i,j\\}\\in E}(\\lvert\\phi_s\\rangle\\langle\\phi_s\\rvert)_{i,j}.$$\n\n每个边算符在顶点 $i$ 和 $j$ 上按给定的双量子比特算符作用，在其余顶点上按恒等算符作用。设 $\\mathcal H_{\\mathrm{odd}}$ 为含奇数个一的比特串所对应的计算基向量张成的子空间。$H_s$ 的非对角项每次改变两个比特，因此保持该子空间。将全空间本征值按非降顺序排列并计入重数。问以下等式是否对给定范围内的每个图和参数都成立。\n\n$$\\lambda_2(H_s)=\\lambda_{\\min}\\!\\bigl(H_s\\vert_{\\mathcal H_{\\mathrm{odd}}}\\bigr).$$",
+          "title": "Wong、Bravyi、Gosset 与 Liu 关于零相位奇权谱的猜想二",
+          "value": "若猜想成立，奇权限制的最小本征值就给出第一激发能级，全空间谱隙可由两个奇偶子空间的最低能量之差求得。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Benjamin Wong",
+          "Sergey Bravyi",
+          "David Gosset",
+          "Yinchen Liu"
+        ],
+        "locator": "Conjecture Two in Section Five, Subsection Five, on page twenty-four.",
+        "path": "README.md",
+        "prior_credit": "Wong, Bravyi, Gosset and Liu proved in Lemma Twelve that the ground-state eigenvalue is simple and its eigenvector lies in the even-weight subspace. In Lemma Thirteen they established the conjectured equality for star graphs on at least three vertices in the parameter range of the conjecture.",
+        "revision": "7ca758e478d1e8e8a7e70fbc08426727c311ab3f",
+        "sha256": "8037529ae362329dccd58328ee92f0f05291d304f8e4c82762ce159f325f1306"
+      },
+      "state": "preparing",
+      "target_digest": "6b4be202841d0c06fb65689966d60a4e3c4a199f1de878db5f52bd8e1596b2cc"
+    }
+  }
 }
